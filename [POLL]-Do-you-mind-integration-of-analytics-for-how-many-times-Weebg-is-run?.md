@@ -1,0 +1,2 @@
+[![](https://m131jyck4m.execute-api.us-west-2.amazonaws.com/prod/poll/01BSWRZM1PEGCN6EF0V5Y2FVTR/Yes)](https://m131jyck4m.execute-api.us-west-2.amazonaws.com/prod/poll/01BSWRZM1PEGCN6EF0V5Y2FVTR/Yes/vote)
+[![](https://m131jyck4m.execute-api.us-west-2.amazonaws.com/prod/poll/01BSWRZM1PEGCN6EF0V5Y2FVTR/No)](https://m131jyck4m.execute-api.us-west-2.amazonaws.com/prod/poll/01BSWRZM1PEGCN6EF0V5Y2FVTR/No/vote)
